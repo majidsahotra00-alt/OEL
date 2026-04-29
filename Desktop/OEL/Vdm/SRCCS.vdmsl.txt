@@ -1,0 +1,13 @@
+functions
+
+detectTrain: real -> bool
+detectTrain(distance) ==
+  return distance <= 1000;
+
+controlBarrier: bool -> bool
+controlBarrier(trainDetected) ==
+  if trainDetected then
+    return false  -- barrier closed
+  else
+    return true;  -- barrier open  
+    

@@ -1,0 +1,20 @@
+Requirement:
+
+“The system should quickly ensure barrier safety when a train is nearby.” 
+
+Defects:
+ 
+Not clear (Ambiguity):
+“quickly” → we don’t know how fast
+“nearby” → we don’t know how far
+
+Cannot be tested (Non-verifiable):
+We cannot measure “quickly”, so we can’t check if system is correct
+
+Incomplete:
+“barrier safety” is unclear → what should system actually do? close barrier? turn on alarm? 
+
+Refined Requirements:
+R1: If a train comes within 1000 meters, the barrier must close within 5 seconds.
+R2: The barrier must stay closed until the train has completely passed.
+R3: The system must turn on warning lights and alarm 3 seconds before closing the barrier.
